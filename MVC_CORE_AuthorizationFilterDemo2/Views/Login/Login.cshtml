@@ -1,0 +1,19 @@
+﻿@{
+    ViewData["Title"] = "Login Page";
+}
+
+<h2>🔐 Login</h2>
+
+<form method="post" asp-action="Login" asp-controller="Login">
+    <div>
+        <label>Username:</label>
+        <input type="text" name="userName" required />
+    </div>
+    <div>
+        <label>Password:</label>
+        <input type="password" name="password" required />
+    </div>
+    <button type="submit">Login</button>
+</form>
+
+<p style="color:red;">@ViewBag.Message</p>
